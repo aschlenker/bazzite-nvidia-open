@@ -1,4 +1,4 @@
-# Bazzite Nvidia Open
+# Bazzite NVIDIA Open
 
 Bazzite image with customizations for development and retro gaming.
 
